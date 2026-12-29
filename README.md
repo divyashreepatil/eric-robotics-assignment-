@@ -1,4 +1,4 @@
-# eric-robotics-assignment-
+# ERIC-robotics-assignment-
 YOLOv8-based object detection and approximate distance estimation using BDD100K dataset.
 
 # Object Detection and Distance Estimation for Robotics Navigation

@@ -204,3 +204,17 @@ This project demonstrates a basic computer vision pipeline combining YOLOv8-base
 It covers dataset preprocessing, model training, evaluation, inference performance comparison and visualization of detected objects with estimated distances.
 
 The implementation provides a foundation for exploring computer vision applications in robotics navigation and road-scene understanding.
+
+Author
+
+Full Name: Divyashree Anant Patil
+
+Contact
+
+Name: Divyashree Anant Patil
+
+Phone: +91 7028159191
+
+Email: divyashreepatil31@gmail.com
+
+GitHub: https://github.com/divyashreepatil
